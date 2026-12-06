@@ -41,16 +41,11 @@
         </p>
         <p> Main Reasons</p>
         <ol>
-            <li> Code Reusability :- Write once and use many times.
-            </li>
-            <li> Reduce Code Repetition :- Avoid writing the same code again and again.
-            </li>
-            <li> Easy Maintenance :-If you need to change something, you can update the function in one place.
-            </li>
-            <li> Better Organization :-Functions divide large programs into smaller tasks.
-            </li>
-            <li> Readability :- Functions make code easier to understand
-            </li>
+            <li> Code Reusability :- Write once and use many times. </li>
+            <li> Reduce Code Repetition :- Avoid writing the same code again and again.</li>
+            <li> Easy Maintenance :-If you need to change something, you can update the function in one place.</li>
+            <li> Better Organization :-Functions divide large programs into smaller tasks.</li>
+            <li> Readability :- Functions make code easier to understand. </li>
         </ol>
 
     </div>
@@ -118,7 +113,7 @@
     </div>
 
 
-<h3>Return Value</h3>
+    <h3>Return Value</h3>
     <div>
         <p> What is a Return Value? </p>
         <p> A Return Value is the result that a function sends back to the place where the function was called. in
@@ -138,7 +133,7 @@
 
     </div>
 
-    <div class="scope">
+    <div>
         <h3>Function Scope</h3>
         <p> what is the Function Scope? </p>
         <p>Scope refers to the area of a program where a variable or function can be accessed. In simple words, Scope
@@ -146,157 +141,272 @@
         </p>
 
         <dl>
-                <dt><h4>A. Global Scope </h4> </dt>
-                    <dd> A variable declared outside all functions and blocks at the top level is generally in the Global Scope.
-                        It can be accessed by functions in that scope. </dd>
-                        <p> 
- <span>Example :- </span> let name = "JavaScript"; <br>
+            <dt>
+                <h4>A. Global Scope </h4>
+            </dt>
+            <dd> A variable declared outside all functions and blocks at the top level is generally in the Global Scope.
+                It can be accessed by functions in that scope. </dd>
+            <p>
+                <span>Example :- </span> let name = "JavaScript"; <br>
 
-function greet() { <br>
-    console.log(name);<br>
-}<br>
+                function greet() { <br>
+                console.log(name);<br>
+                }<br>
 
-function welcome() { <br>
-    console.log(name); <br>
-} <br>
+                function welcome() { <br>
+                console.log(name); <br>
+                } <br>
 
-greet(); <br>
-welcome(); <br>
+                greet(); <br>
+                welcome(); <br>
 
-<p> Output </p> <span>JavaScript </span>
-  <br> JavaScript
-</p>
-            
-                <dt><h4> B. Function Scope</h4> </dt>
-                    <dd> A variable declared inside a function is available only inside that function (and its nested scopes).</dd>
-            <p> 
+            <p> Output </p> <span>JavaScript </span>
+            <br> JavaScript
+            </p>
+
+            <dt>
+                <h4> B. Function Scope</h4>
+            </dt>
+            <dd> A variable declared inside a function is available only inside that function (and its nested scopes).
+            </dd>
+            <p>
                 Example:-
- <span> function student() { </span> <br>
-    let name = "JavaScript"; <br>
+                <span> function student() { </span> <br>
+                let name = "JavaScript"; <br>
 
-    console.log(name); <br>
-} <br>
+                console.log(name); <br>
+                } <br>
 
-student(); <br>
-Output: <span>JavaScript</span>
+                student(); <br>
+                Output: <span>JavaScript</span>
 
             </p>
-            
-                <dt> <h4>C. Block Scope </h4></dt>
-                    <dd> A Block is a section of code surrounded by curly braces { }. Variables declared with let and const
-                inside a block are accessible only inside that block.</dd>
-<p> Example:-
-<span>  if (true) { </span> <br>
-    let age = 20;<br>
-    const name = "Shibiya"; <br>
 
-    console.log(age); <br>
-    console.log(name);<br>
-} <br>
- <span> Output:</span>
-20 <br>
-Shibiya 
-</p>
+            <dt>
+                <h4>C. Block Scope </h4>
+            </dt>
+            <dd> A Block is a section of code surrounded by curly braces { }. Variables declared with let and const
+                inside a block are accessible only inside that block.</dd>
+            <p> Example:-
+                <span> if (true) { </span> <br>
+                let age = 20;<br>
+                const name = "Shibiya"; <br>
+
+                console.log(age); <br>
+                console.log(name);<br>
+                } <br>
+                <span> Output:</span>
+                20 <br>
+                Shibiya
+            </p>
         </dl>
     </div>
 
-<div>
-    <h3>Local vs Global Variables </h3>
-    <dl>
-        <dt> Global Variable </dt>
-        <dd> 	A Global Variable is declared outside a function and can be accessed from the relevant surrounding scope.</dd>
-    <dt>Local Variable </dt>
-    <dd> 	A Local Variable is declared inside a function and can be accessed only within that function and its nested scopes. </dd>
-    
-<p>Example:- <span> <br>let college = "Uki Technology school"; [Global variable] </span> 
-<br>
-function studentDetails() { <br>
-    let studentName = "Shibiya"; [Local Variable ] <br>
+    <div>
+        <h3>Local vs Global Variables </h3>
+        <dl>
+            <dt> Global Variable </dt>
+            <dd> A Global Variable is declared outside a function and can be accessed from the relevant surrounding
+                scope.</dd>
+            <dt>Local Variable </dt>
+            <dd> A Local Variable is declared inside a function and can be accessed only within that function and its
+                nested scopes. </dd>
 
-    console.log(studentName);<br>
-    console.log(college); <br>
-} <br>
+            <p>Example:- <span> <br>let college = "Uki Technology school"; [Global variable] </span>
+                <br>
+                function studentDetails() { <br>
+                let studentName = "Shibiya"; [Local Variable ] <br>
 
-studentDetails(); <br>
-Output:
- <span>Shibiya <br>
-Uki Technology school </span> 
+                console.log(studentName);<br>
+                console.log(college); <br>
+                } <br>
 
-</p>
-    </dl>
-</div>
+                studentDetails(); <br>
+                Output:
+                <span>Shibiya <br>
+                    Uki Technology school </span>
+
+            </p>
+        </dl>
+    </div>
 
 
-<div>
-    <h3>Function Reusability</h3>
-    <dl>
-        <dt>What is Function Reusability? </dt>
-        <dd>Function Reusability means creating a function once and using it multiple times in different places of a program. </dd>
-   <p>
-    function add(a, b) { <br>
-    return a + b; <br>
-} <br>
-console.log(add(10, 20));<br>
-console.log(add(50, 30));<br>
-console.log(add(100, 200));<br>
-Output: <br>
-30 <br>
-80 <br>
-300<br> 
+    <div>
+        <h3>Function Reusability</h3>
+        <dl>
+            <dt>What is Function Reusability? </dt>
+            <dd>Function Reusability means creating a function once and using it multiple times in different places of a
+                program. </dd>
+            <p>
+                function add(a, b) { <br>
+                return a + b; <br>
+                } <br>
+                console.log(add(10, 20));<br>
+                console.log(add(50, 30));<br>
+                console.log(add(100, 200));<br>
+                Output: <br>
+                30 <br>
+                80 <br>
+                300<br>
 
-   </p>
-    </dl>
-</div>
+            </p>
+        </dl>
+    </div>
 
-<div>
-    <h3>Modular Programming</h3>
-    <dl>What is Modular Programming?    </dl>
-<dd> Modular Programming is a programming approach in which a large program is divided into smaller, independent and manageable parts called Modules.</dd>
+    <div>
+        <h3>Modular Programming</h3>
+        <dl>What is Modular Programming? </dl>
+        <dd> Modular Programming is a programming approach in which a large program is divided into smaller, independent
+            and manageable parts called Modules.</dd>
 
-<p> <br> JavaScript Example:- <span>Imagine we organize our code into different files:</span> 
- <br>my-project/
- <br>│
- <br>├── main.js
- <br>├── calculator.js
- <br>├── greeting.js
- <br>└── student.js
-</p> 
+        <p> <br> JavaScript Example:- <span>Imagine we organize our code into different files:</span>
+            <br>my-project/
+            <br>│
+            <br>├── main.js
+            <br>├── calculator.js
+            <br>├── greeting.js
 
-</div>
+            <br>
 
-<div>
-    <h4>
-        Pure Function
-    </h4>
-    <p> What is a Pure Function? </p>
-    <p> A Pure Function is a function that always returns the same output for the same input and does not produce any side effects.</p>
+            <br> calculator.js
+            <br> export function add(a, b) {
+            <br> return a + b;
+            <br> }
+            <br> greeting.js
+            <br> export function greet(name) {
+            <br> return "Hello " + name;
+            <br> }
+            <br> main.js
+            <br> import { add } from "./calculator.js";
+            <br> import { greet } from "./greeting.js";
 
-</div>
+            <br> console.log(add(10, 20));
+            <br> console.log(greet("shibiya"));
+            <br> Output:
+            <br> 30
+            <br> Hello shibiya
 
-<div>
-    <h4>Impure Function </h4>
-    <p>
-        What is an Impure Function? <br>
-An Impure Function is a function that depends on or changes external data, or produces side effects. Its output may change even when the same input is provided.
-    </p>
 
-</div>
-<div>
-    <h3>Function Composition</h3>
-        <p>  What is Function Composition?
-<br>Function Composition is the process of combining two or more functions so that the output of one function becomes the input of another function.
-<br>One function's output becomes another function's input.
-  </p> 
-</div>
 
-<div>
-    <h3> Recursion Introduction </h3>
-    <p> What is Recursion Introduction?
-<br> Recursion is a programming technique in which a function calls itself to solve a problem.
-, A Recursive Function keeps calling itself until a specific stopping condition is reached.
-</p>
 
-</div>
+        </p>
+
+    </div>
+
+    <div>
+        <h4>
+            Pure Function </h4>
+        <dl>
+            <dd> What is a Pure Function? </dd>
+            <dt> A Pure Function is a function that always returns the same output for the same input and does not
+                produce any side effects. </dt>
+        </dl>
+
+        <br> Example
+        <br> function add(a, b) {
+        <br> return a + b;
+        <br> }
+
+        <br> console.log(add(10, 20));
+        <br> console.log(add(10, 20));
+        <br> console.log(add(10, 20));
+        <br> Output:
+        <br> 30
+        <br> 30
+        <br> 30
+
+
+    </div>
+
+    <div>
+        <h4>Impure Function </h4>
+        <dl>
+            <dt> What is an Impure Function? </dt>
+            <dd> An Impure Function is a function that depends on or changes external data, or produces side effects.
+                Its output may change even when the same input is provided.
+            </dd>
+        </dl>
+        <br> Example
+        <br> let total = 100;
+        <br>
+        <br> function addAmount(amount) {
+        <br> total = total + amount;
+        <br>
+        <br> return total;
+        <br>}
+        <br>
+        <br> console.log(addAmount(50));
+        <br>console.log(addAmount(50));
+        <br>console.log(addAmount(50));
+        <br>Output:
+        <br>150
+        <br>200
+        <br>250
+
+    </div>
+    <div>
+        <h3>Function Composition</h3>
+        <dl>
+            <dt> What is Function Composition? </dt>
+            <dd> Function Composition is the process of combining two or more functions so that the output of one
+                function becomes the input of another function.
+                <br>One function's output becomes another function's input.
+            </dd>
+        </dl>
+
+        <br> JavaScript Example
+        <br> function multiplyByTwo(number) {
+        <br> return number * 2;
+        <br> }
+
+        <br> function addTen(number) {
+        <br> return number + 10;
+        <br> }
+
+        <br> let result = addTen(multiplyByTwo(5));
+
+        <br> console.log(result);
+        <br> Output:
+        <br> 20
+
+
+    </div>
+
+    <div>
+        <h3> Recursion Introduction </h3>
+        <dl>
+            <dt>What is Recursion Introduction? </dt>
+            <dd> Recursion is a programming technique in which a function calls itself to solve a problem.
+                , A Recursive Function keeps calling itself until a specific stopping condition is reached. </dd>
+            <br>
+            <div>Example: Countdown <br>
+                function countdown(number) { <br>
+
+                if (number === 0) { <br>
+                console.log("Finished!"); <br>
+                return; <br>
+                } <br>
+
+                console.log(number); <br>
+
+                countdown(number - 1); <br>
+                } <br>
+
+                countdown(5);
+                <br>
+                <br> Output:
+                <br> 5
+                <br> 4
+                <br> 3
+                <br> 2
+                <br> 1
+                <br> Finished
+
+
+            </div>
+            </p>
+
+    </div>
 
 
 
