@@ -18,46 +18,66 @@
     <h3> Function theory </h3>
 
     <div>
-        <p> What is a Function?</p>
-        <p>A Function is a reusable block of code designed to perform a particular task.
-            <br> In simple words, a function is a group of statements written together to perform a specific operation.
-        </p>
+        <dl><dt>What is a Function?</dt> 
+        <dd>A Function is a reusable block of code designed to perform a particular task.
+            <br> In simple words, a function is a group of statements written together to perform a specific operation. </dd>
+        </dl>
     </div>
 
-    <div>
-        <p>Function Structure </p>
+    <fieldset>
+    <legend>Function Structure </legend>
         function definition//
         <p> <b> function functionName (parameter){ <br>
                 console.log ( functionName );<br>
                 }<br></b></p>
         function calling // <br>
         <p> <b> functionName ()</b></p>
-    </div>
+    </fieldset>
+ <div>
+    <br>
+     Example code:- 
+     <br>
+     <br>  function greet(){
+         <br> console.log( "Welcome! ")
+     <br> };
+ <br> 
+     <br> output--->  <br> greet();
+</div>
+
+
+<br>
+<button id="functionRunBtn"> Run Example </button>
+<div id="output"> </div>
 
     <div>
-        <p> why do we need functions?</p>
-        <p> Functions are important because they help us write clean, organized and reusable code.
-            <br> Without functions, we may need to write the same code many times.
-        </p>
+        <dl>
+            <dt> <h3> why do we need functions? </h3></dt>
+        <dd>Functions are important because they help us write clean, organized and reusable code.
+            <br> Without functions, we may need to write the same code many times. </dd>
+            </dl> 
         <p> Main Reasons</p>
-        <ol>
+        <ul type="square">
             <li> Code Reusability :- Write once and use many times. </li>
             <li> Reduce Code Repetition :- Avoid writing the same code again and again.</li>
             <li> Easy Maintenance :-If you need to change something, you can update the function in one place.</li>
             <li> Better Organization :-Functions divide large programs into smaller tasks.</li>
             <li> Readability :- Functions make code easier to understand. </li>
-        </ol>
+        </ul>
 
     </div>
 
     <p>
-        why do we need functions <br>
     <div> //without function
         <br> console.log("Welcome!");
         <br> console.log("Welcome!");
         <br> console.log("Welcome!");
-    </div>
+    </div> </p>
+
     <br>
+    <button id="withoutFun"> Run Example </button>
+    <div id="outputWithout"> </div>
+
+     <br>
     <div>// with function <br>
 
         <span> function welcome() { </span>
@@ -67,6 +87,9 @@
         <br>welcome();
         <br>welcome();
         <br>welcome();
+<br>
+         <button id="withFun">Run Example</button> 
+            <div id="outputWith"> </div>
     </div>
     <br> // Both produce the same output, but the second example is easier to maintain and reuse.
 
