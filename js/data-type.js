@@ -1,0 +1,1 @@
+alert( "Data type page is running...")
